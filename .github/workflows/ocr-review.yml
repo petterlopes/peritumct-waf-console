@@ -29,7 +29,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: OpenCodeReview
-        uses: alibaba/open-code-review@4236c871fe8130aa840a2a1c0922f469e87e0416 # v1.13.8
+        uses: alibaba/open-code-review@de86a3b8461833376ede9c1ad03cf267d9056432 # v1.14.5
         with:
           llm_url: ${{ secrets.OCR_LLM_URL }}
           llm_auth_token: ${{ secrets.OCR_LLM_AUTH_TOKEN }}
